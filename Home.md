@@ -2,7 +2,8 @@
 ##### Flyspray is an uncomplicated, web-based bug tracking system for assisting with software development. 
 ***
 <br/>
-###### Actual release: 0.9.9.7 [Download ZIP](http://flyspray.org/flyspray-0.9.9.7.zip)  
+###### Actual release: 0.9.9.7 [Download ZIP](http://flyspray.org/packed/flyspray-0.9.9.7.zip)  
+###### Upcoming version: 1.0 Alpha 1 - Expected 16/17th of march 2015  
 ###### Upcoming version: 1.0 - Expected april/may 2015
 <br/><br/><br/><br/><br/><br/><br/><br/>
 _Flyspray is proudly sponsored by [The Veloz Group](http://www.thevelozgroup.com/)_
