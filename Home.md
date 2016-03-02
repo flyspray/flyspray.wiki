@@ -5,4 +5,4 @@
 
 ###### Actual release: 0.9.9.7 [Download ZIP](http://flyspray.org/packed/flyspray-0.9.9.7.zip)  
 ###### Dev release: 1.0 beta2 (2015-10-12) [Github releases](https://github.com/Flyspray/flyspray/releases)
-###### Upcoming release: 1.0 - End 2015
+###### Upcoming release: 1.0 RC - March 2016
