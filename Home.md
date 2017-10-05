@@ -3,7 +3,7 @@
 
 ### Currently undergoing feature freeze for 1.0 release
 
-##### Actual release: Flyspray 1.0-rc4 (2016-11-18)
+##### Actual release: Flyspray 1.0-rc6 (2017-10-05)
 
 https://github.com/Flyspray/flyspray/releases
 
