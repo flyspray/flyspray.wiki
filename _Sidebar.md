@@ -1,7 +1,7 @@
 #### Features
-* PHP5.3 - PHP5.6 compatible (PHP5.2 limited support) 
+* PHP5.4 - PHP7.3 compatible (PHP5.2, PHP5.3 limited support) 
 * Web-based, platform-independent
-* Multiple database support, currently MySQL and PostgreSQL
+* Multiple database type support, currently MySQL and PostgreSQL
 * Easy installation
 * Easy to use
 * Multiple projects
