@@ -18,5 +18,5 @@
 * Activity Bars for projects and user activity
 * Comments
 * Roadmaps
-* Oauth2 support (Google, Facebook, Github, Microsoft)
+* OAuth2 support (Google, Facebook, Github, Microsoft)
 * Effort tracking
